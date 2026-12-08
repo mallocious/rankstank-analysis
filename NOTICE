@@ -1,0 +1,6 @@
+XProtect, XProtect Remediator and macOS are Apple Inc. software and trademarks. This repository
+contains no Apple code and does not reproduce Apple's detection rule: it describes what the
+binary does and lists the indicators it looks for. tools/decode_strings.py reads your own copy
+of the file on your own Mac. Not affiliated with or endorsed by Apple.
+
+3CX and 3CX Desktop App are trademarks of 3CX. Not affiliated with 3CX.
